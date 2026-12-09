@@ -6,6 +6,15 @@ CS5004 Advanced Generative AI · FAST-NUCES Lahore
 
 DebateRAG checks a claim against a selected contract. The research question is whether debate over retrieved evidence improves verdict accuracy and reduces unsupported assertions. The project will compare zero-shot inference, single-agent RAG, and a Retriever–Pro–Con–Judge workflow on the same reviewed benchmark.
 
+## Classroom demo
+
+[Open DebateRAG on GitHub Pages](https://burhanhadi.github.io/DebateRAG/)
+
+- Open **Architecture → Replay two rounds → Debate**, then expand the second round to see each agent’s argument and the judge’s assessment.
+- In **Verification Lab**, choose a recorded benchmark case to replay its verdict and inspect its citations. Open **Benchmark** to compare the three methods across the 40 test claims.
+
+The hosted demo works without a GitHub login or API key. To verify a new claim with OpenRouter, run the local app below.
+
 ## Start the showcase
 
 Open [DebateRAG-Showcase.html](DebateRAG-Showcase.html) from your local copy in Chrome. It works offline with the original benchmark runs, source contracts, and no API key. In **Verification Lab**, pick a benchmark example and click **Replay debate**. Open **Debate** for the transcript or click a citation to see the source. For a recorded two-round run, open **Architecture → Replay two rounds**.
