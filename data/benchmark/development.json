@@ -1,0 +1,123 @@
+[
+  {
+    "claim_id": "development-001",
+    "target_doc_id": "nda033",
+    "dataset_id": 123,
+    "claim": "Manitoba Housing can demand return of confidential information and written notes.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "Clause 4 requires return upon demand or when discussions conclude.",
+    "gold_evidence": [
+      {
+        "start": 1260,
+        "end": 1382,
+        "text": "upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "development-002",
+    "target_doc_id": "nda035",
+    "dataset_id": 125,
+    "claim": "A party can end the agreement early by giving 30 days’ written notice.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "The expiration clause explicitly allows that form of earlier termination.",
+    "gold_evidence": [
+      {
+        "start": 7538,
+        "end": 7632,
+        "text": "unless earlier terminated by a Party by giving the other Party thirty (30) days written notice"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "development-003",
+    "target_doc_id": "nda034",
+    "dataset_id": 124,
+    "claim": "The agreement permits the company to make commercial use of the confidential information by default during the protection period.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "Working under the default rule, commercial use is expressly prohibited.",
+    "gold_evidence": [
+      {
+        "start": 1763,
+        "end": 1826,
+        "text": "not use the Confidential Information for any commercial purpose"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "development-004",
+    "target_doc_id": "nda038",
+    "dataset_id": 130,
+    "claim": "Independently developed information always qualifies as confidential under this agreement.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "The definition excludes information independently developed or legitimately acquired.",
+    "gold_evidence": [
+      {
+        "start": 1771,
+        "end": 1841,
+        "text": "is independently developed or acquired legitimately by Receiving Party"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "development-005",
+    "target_doc_id": "nda032",
+    "dataset_id": 122,
+    "claim": "The recipient may disclose confidential information in response to a court requirement.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Disclosure is limited to the extent required, and the recipient must give as much notice as possible to the extent legally permitted.",
+    "gold_evidence": [
+      {
+        "start": 1271,
+        "end": 1530,
+        "text": "may disclose Confidential Information to the extent required by law or by a court or other authority of competent jurisdiction provided that, to the extent it is legally permitted to do so, it gives the Discloser as much notice of this disclosure as possible."
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "development-006",
+    "target_doc_id": "nda037",
+    "dataset_id": 128,
+    "claim": "The recipient may exploit the discloser’s confidential information.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Clause 2.1 restricts exploitation subject to the agreement’s permitted purpose or prior written consent.",
+    "gold_evidence": [
+      {
+        "start": 5861,
+        "end": 5922,
+        "text": "except with the prior written consent of the Disclosing Party"
+      },
+      {
+        "start": 6168,
+        "end": 6215,
+        "text": "Not use or exploit the Confidential Information"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "development-007",
+    "target_doc_id": "nda036",
+    "dataset_id": 126,
+    "claim": "The vendor must renew a specific named professional certification every June.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The document does not establish that certification or June renewal requirement.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "development-008",
+    "target_doc_id": "nda039",
+    "dataset_id": 131,
+    "claim": "The agreement fixes a minimum annual cyber insurance premium of USD 10,000.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The agreement does not establish a minimum insurance premium.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  }
+]

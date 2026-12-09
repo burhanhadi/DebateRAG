@@ -1,0 +1,11 @@
+{
+  "claims": 40,
+  "matched_failures": 0,
+  "debate_only_correct": 6,
+  "matched_only_correct": 1,
+  "debate_correct": 27,
+  "matched_rag_correct": 22,
+  "debate_accuracy": 0.675,
+  "matched_rag_accuracy": 0.55,
+  "cost_usd": 0.05545005
+}

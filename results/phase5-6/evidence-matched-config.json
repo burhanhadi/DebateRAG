@@ -1,0 +1,6 @@
+{
+  "predictions_sha256": "75bffafec00547b0accfc44b97634d71793f8aaae1639086fbf4bf5edd1d1018",
+  "model": "openai/gpt-5.4-mini",
+  "script_sha256": "f208116c4d9498176c5d448c6264cde479de92e849be3741dd82fec35d146b4e",
+  "purpose": "exploratory evidence-matched comparison"
+}

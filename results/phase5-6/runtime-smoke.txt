@@ -1,0 +1,15 @@
+Smoke checks use temporary indexes to preserve the frozen benchmark snapshot.
+Python 3.13.9
+langgraph 1.2.25
+chromadb 1.5.9
+sentence-transformers 5.7.0
+Verified restored text hashes and inventory. Source archive is currently absent.
+PASS ContractNLI integrity
+PASS SQLite document-scoped retrieval
+PASS LangGraph state transition
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 10337.23it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1844 > 256). Running this sequence through the model will result in indexing errors
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 21516.75it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 25550.82it/s]
+PASS MiniLM/Chroma full-corpus retrieval
+PASS OpenRouter structured inference

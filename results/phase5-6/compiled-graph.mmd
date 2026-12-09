@@ -1,0 +1,22 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	retriever(retriever)
+	pro(pro)
+	con(con)
+	judge(judge)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> retriever;
+	con --> judge;
+	judge -. &nbsp;finish&nbsp; .-> __end__;
+	judge -.-> pro;
+	pro --> con;
+	retriever --> pro;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+

@@ -1,0 +1,433 @@
+{
+  "config": {
+    "protocol": 1,
+    "split": "test",
+    "claim_ids": [
+      "test-001",
+      "test-002",
+      "test-003",
+      "test-004",
+      "test-005",
+      "test-006",
+      "test-007",
+      "test-008",
+      "test-009",
+      "test-010",
+      "test-011",
+      "test-012",
+      "test-013",
+      "test-014",
+      "test-015",
+      "test-016",
+      "test-017",
+      "test-018",
+      "test-019",
+      "test-020",
+      "test-021",
+      "test-022",
+      "test-023",
+      "test-024",
+      "test-025",
+      "test-026",
+      "test-027",
+      "test-028",
+      "test-029",
+      "test-030",
+      "test-031",
+      "test-032",
+      "test-033",
+      "test-034",
+      "test-035",
+      "test-036",
+      "test-037",
+      "test-038",
+      "test-039",
+      "test-040"
+    ],
+    "architectures": [
+      "zero-shot",
+      "rag",
+      "debate"
+    ],
+    "model": "openai/gpt-5.4-mini",
+    "backend": "lexical",
+    "top_k": 5,
+    "rounds": 1,
+    "order_seed": 56,
+    "langgraph": "1.2.25",
+    "python": "3.13.9",
+    "index_sha256": "933c9c460eb99f1e1c15e3667d53532c1ce04cb5c1235b0cf5811c724920816f",
+    "benchmark_sha256": "4fd5ae406043cfb1d168b9e21a6e47818599bd9fd8df60b65c00a4f1124261a7",
+    "source_sha256": {
+      "benchmark.py": "b859f466bbd0272a3d2c4f27c38b062c6d1fb46be6eeb79d633435213209ea6a",
+      "corpus.py": "b45eb9eb0e1415c8cbee1e56c32cb7a93bb2d215cd52c483f78865dcb79f8675",
+      "evaluate.py": "faf0008601d2360fc37acdc41225c217096fa3c6ba482843849ed50267dc799a",
+      "experiments.py": "4ba807a35deccf39ca91d5be25b6c18211bd884e9efebdcdb35f097f9e54c36a",
+      "inference.py": "836f822723d89b998261833727272fb592866ba880f040519e4918e5356d412e",
+      "retrieval.py": "ab152d497b13db09d9849ee6afdd08dabac5cbe5a22589b62a7261c175243fe2",
+      "verification.py": "e8ddcb1a3be27220949435e3705536cc1597a58507cd3b34b32fda9a1db82fef"
+    }
+  },
+  "methods": {
+    "zero-shot": {
+      "claims": 40,
+      "completed": 39,
+      "correct": 22,
+      "accuracy": 0.55,
+      "macro_f1": 0.518867716951241,
+      "conditional_accuracy": 0.08333333333333333,
+      "class_metrics": {
+        "SUPPORTED": {
+          "support": 10,
+          "predicted": 14,
+          "true_positives": 9,
+          "precision": 0.6428571428571429,
+          "recall": 0.9,
+          "f1": 0.75
+        },
+        "REFUTED": {
+          "support": 10,
+          "predicted": 13,
+          "true_positives": 5,
+          "precision": 0.38461538461538464,
+          "recall": 0.5,
+          "f1": 0.43478260869565216
+        },
+        "CONDITIONAL": {
+          "support": 12,
+          "predicted": 1,
+          "true_positives": 1,
+          "precision": 1.0,
+          "recall": 0.08333333333333333,
+          "f1": 0.15384615384615385
+        },
+        "INSUFFICIENT_INFORMATION": {
+          "support": 8,
+          "predicted": 11,
+          "true_positives": 7,
+          "precision": 0.6363636363636364,
+          "recall": 0.875,
+          "f1": 0.7368421052631579
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 9,
+          "REFUTED": 0,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 1,
+          "EXECUTION_FAILURE": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 2,
+          "REFUTED": 5,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 3,
+          "EXECUTION_FAILURE": 0
+        },
+        "CONDITIONAL": {
+          "SUPPORTED": 2,
+          "REFUTED": 8,
+          "CONDITIONAL": 1,
+          "INSUFFICIENT_INFORMATION": 0,
+          "EXECUTION_FAILURE": 1
+        },
+        "INSUFFICIENT_INFORMATION": {
+          "SUPPORTED": 1,
+          "REFUTED": 0,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 7,
+          "EXECUTION_FAILURE": 0
+        }
+      },
+      "refusal": {
+        "support": 8,
+        "predicted": 11,
+        "true_positives": 7,
+        "precision": 0.6363636363636364,
+        "recall": 0.875,
+        "f1": 0.7368421052631579
+      },
+      "citation_validity": null,
+      "emitted_citations": 0,
+      "citation_faithfulness": null,
+      "citation_faithfulness_cases": 0,
+      "retrieval_recall_at_k": null,
+      "retrieval_gold_spans": 0,
+      "unsupported_assertion_rate": 0.5357142857142857,
+      "unsupported_assertions": 45,
+      "audited_assertions": 84,
+      "audited_claims": 39,
+      "scope_violations": 0,
+      "mean_latency_seconds": 6.500594871794872,
+      "median_latency_seconds": 5.8407,
+      "provider_completions": 40,
+      "prompt_tokens": 8882,
+      "completion_tokens": 2715,
+      "total_tokens": 11597,
+      "mean_tokens_per_successful_claim": 289.20512820512823,
+      "successful_claims_with_tokens": 39,
+      "claims_with_cost": 40,
+      "cost_usd": 0.018879,
+      "error_categories": {
+        "zero_shot_verdict_disagreement": 17,
+        "execution_failure": 1
+      }
+    },
+    "rag": {
+      "claims": 40,
+      "completed": 40,
+      "correct": 22,
+      "accuracy": 0.55,
+      "macro_f1": 0.44940925087983913,
+      "conditional_accuracy": 0.08333333333333333,
+      "class_metrics": {
+        "SUPPORTED": {
+          "support": 10,
+          "predicted": 14,
+          "true_positives": 10,
+          "precision": 0.7142857142857143,
+          "recall": 1.0,
+          "f1": 0.8333333333333334
+        },
+        "REFUTED": {
+          "support": 10,
+          "predicted": 24,
+          "true_positives": 10,
+          "precision": 0.4166666666666667,
+          "recall": 1.0,
+          "f1": 0.5882352941176471
+        },
+        "CONDITIONAL": {
+          "support": 12,
+          "predicted": 1,
+          "true_positives": 1,
+          "precision": 1.0,
+          "recall": 0.08333333333333333,
+          "f1": 0.15384615384615385
+        },
+        "INSUFFICIENT_INFORMATION": {
+          "support": 8,
+          "predicted": 1,
+          "true_positives": 1,
+          "precision": 1.0,
+          "recall": 0.125,
+          "f1": 0.2222222222222222
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 10,
+          "REFUTED": 0,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 0,
+          "EXECUTION_FAILURE": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 0,
+          "REFUTED": 10,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 0,
+          "EXECUTION_FAILURE": 0
+        },
+        "CONDITIONAL": {
+          "SUPPORTED": 4,
+          "REFUTED": 7,
+          "CONDITIONAL": 1,
+          "INSUFFICIENT_INFORMATION": 0,
+          "EXECUTION_FAILURE": 0
+        },
+        "INSUFFICIENT_INFORMATION": {
+          "SUPPORTED": 0,
+          "REFUTED": 7,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 1,
+          "EXECUTION_FAILURE": 0
+        }
+      },
+      "refusal": {
+        "support": 8,
+        "predicted": 1,
+        "true_positives": 1,
+        "precision": 1.0,
+        "recall": 0.125,
+        "f1": 0.2222222222222222
+      },
+      "citation_validity": 1.0,
+      "emitted_citations": 95,
+      "citation_faithfulness": 0.825,
+      "citation_faithfulness_cases": 40,
+      "retrieval_recall_at_k": 0.96875,
+      "retrieval_gold_spans": 32,
+      "unsupported_assertion_rate": 0.12781954887218044,
+      "unsupported_assertions": 17,
+      "audited_assertions": 133,
+      "audited_claims": 40,
+      "scope_violations": 0,
+      "mean_latency_seconds": 6.72898,
+      "median_latency_seconds": 6.3538499999999996,
+      "provider_completions": 40,
+      "prompt_tokens": 48573,
+      "completion_tokens": 4338,
+      "total_tokens": 52911,
+      "mean_tokens_per_successful_claim": 1322.775,
+      "successful_claims_with_tokens": 40,
+      "claims_with_cost": 40,
+      "cost_usd": 0.05595075,
+      "error_categories": {
+        "rag_verdict_disagreement": 18
+      }
+    },
+    "debate": {
+      "claims": 40,
+      "completed": 40,
+      "correct": 27,
+      "accuracy": 0.675,
+      "macro_f1": 0.6774058307533539,
+      "conditional_accuracy": 0.3333333333333333,
+      "class_metrics": {
+        "SUPPORTED": {
+          "support": 10,
+          "predicted": 9,
+          "true_positives": 9,
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        },
+        "REFUTED": {
+          "support": 10,
+          "predicted": 22,
+          "true_positives": 10,
+          "precision": 0.45454545454545453,
+          "recall": 1.0,
+          "f1": 0.625
+        },
+        "CONDITIONAL": {
+          "support": 12,
+          "predicted": 5,
+          "true_positives": 4,
+          "precision": 0.8,
+          "recall": 0.3333333333333333,
+          "f1": 0.47058823529411764
+        },
+        "INSUFFICIENT_INFORMATION": {
+          "support": 8,
+          "predicted": 4,
+          "true_positives": 4,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      },
+      "confusion": {
+        "SUPPORTED": {
+          "SUPPORTED": 9,
+          "REFUTED": 0,
+          "CONDITIONAL": 1,
+          "INSUFFICIENT_INFORMATION": 0,
+          "EXECUTION_FAILURE": 0
+        },
+        "REFUTED": {
+          "SUPPORTED": 0,
+          "REFUTED": 10,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 0,
+          "EXECUTION_FAILURE": 0
+        },
+        "CONDITIONAL": {
+          "SUPPORTED": 0,
+          "REFUTED": 8,
+          "CONDITIONAL": 4,
+          "INSUFFICIENT_INFORMATION": 0,
+          "EXECUTION_FAILURE": 0
+        },
+        "INSUFFICIENT_INFORMATION": {
+          "SUPPORTED": 0,
+          "REFUTED": 4,
+          "CONDITIONAL": 0,
+          "INSUFFICIENT_INFORMATION": 4,
+          "EXECUTION_FAILURE": 0
+        }
+      },
+      "refusal": {
+        "support": 8,
+        "predicted": 4,
+        "true_positives": 4,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      "citation_validity": 1.0,
+      "emitted_citations": 106,
+      "citation_faithfulness": 0.95,
+      "citation_faithfulness_cases": 40,
+      "retrieval_recall_at_k": 0.96875,
+      "retrieval_gold_spans": 32,
+      "unsupported_assertion_rate": 0.16,
+      "unsupported_assertions": 24,
+      "audited_assertions": 150,
+      "audited_claims": 40,
+      "scope_violations": 0,
+      "mean_latency_seconds": 27.77883,
+      "median_latency_seconds": 28.705,
+      "provider_completions": 160,
+      "prompt_tokens": 173023,
+      "completion_tokens": 21346,
+      "total_tokens": 194369,
+      "mean_tokens_per_successful_claim": 4859.225,
+      "successful_claims_with_tokens": 40,
+      "claims_with_cost": 40,
+      "cost_usd": 0.22582425,
+      "error_categories": {
+        "judge_verdict_disagreement": 13
+      }
+    }
+  },
+  "paired_accuracy": {
+    "zero-shot": {
+      "accuracy_delta": 0.125,
+      "debate_only_correct": 9,
+      "baseline_only_correct": 4,
+      "paired_contracts": 32,
+      "bootstrap_95_interval": [
+        -0.023255813953488372,
+        0.2702702702702703
+      ],
+      "bootstrap_samples": 2000
+    },
+    "rag": {
+      "accuracy_delta": 0.125,
+      "debate_only_correct": 7,
+      "baseline_only_correct": 2,
+      "paired_contracts": 32,
+      "bootstrap_95_interval": [
+        0.0,
+        0.2702702702702703
+      ],
+      "bootstrap_samples": 2000
+    }
+  },
+  "prediction_failures": 1,
+  "recorded_failed_attempts": 1,
+  "automated_audit_claims": 40,
+  "recorded_audit_cost_usd": 0.20166675,
+  "all_prediction_attempts_cost_usd": 0.300654,
+  "human_review": {
+    "status": "pending",
+    "selected_claims": 10,
+    "selected_outputs": 30,
+    "reviewed_outputs": 0,
+    "disagreements": {}
+  },
+  "evidence_matched_ablation": {
+    "claims": 40,
+    "matched_failures": 0,
+    "debate_only_correct": 6,
+    "matched_only_correct": 1,
+    "debate_correct": 27,
+    "matched_rag_correct": 22,
+    "debate_accuracy": 0.675,
+    "matched_rag_accuracy": 0.55,
+    "cost_usd": 0.05545005
+  }
+}

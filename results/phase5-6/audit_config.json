@@ -1,0 +1,9 @@
+{
+  "protocol": 1,
+  "predictions_sha256": "75bffafec00547b0accfc44b97634d71793f8aaae1639086fbf4bf5edd1d1018",
+  "auditor_sha256": "a7062d0b325371aa768cb92fb70cfb893248619363250e6cb3f3246cbf8ef848",
+  "model": "openai/gpt-5.4-mini",
+  "seed": 56,
+  "human_audit_claims": 10,
+  "candidate_model": "openai/gpt-5.4-mini"
+}

@@ -1,0 +1,759 @@
+[
+  {
+    "doc_id": "nda000",
+    "dataset_id": 34,
+    "title": "Annex E_Non-Disclosure and Confidentiality Agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.ungm.org/UNUser/Documents/DownloadPublicDocument?docId=287983",
+    "date": "not stated",
+    "path": "nda000.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1316,
+    "character_count": 8585,
+    "sha256_utf8": "ee1509b1fd082aede7e5dbc3e51be53dc4dd0def1ab8b44e53c102fb55b2548f",
+    "original_label_counts": {
+      "Entailment": 13,
+      "NotMentioned": 4
+    }
+  },
+  {
+    "doc_id": "nda001",
+    "dataset_id": 86,
+    "title": "CopAcc_NDA-and-ToP-Mentors_2.0_2017.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.copernicus-masters.com/wp-content/uploads/2017/07/CopAcc_NDA-and-ToP-Mentors_2.0_2017.pdf",
+    "date": null,
+    "path": "nda001.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2021,
+    "character_count": 14944,
+    "sha256_utf8": "189543a6b7b162609cd8de15730b6f7084b8956a666a2befaca102013226f3d3",
+    "original_label_counts": {
+      "Contradiction": 4,
+      "Entailment": 5,
+      "NotMentioned": 8
+    }
+  },
+  {
+    "doc_id": "nda002",
+    "dataset_id": 87,
+    "title": "Cyber Mutual Assistance NDA.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.electricitysubsector.org/-/media/Files/ESCC/Documents/CMA/Cyber-Mutual-Assistance-NDA.ashx?la=en&hash=E1B1FB222570EC29D102F11D7B26BA49EAB19789",
+    "date": null,
+    "path": "nda002.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2189,
+    "character_count": 14967,
+    "sha256_utf8": "aeb9b6c642fe2391d12567a7c19a4825e5b2ea46ef681688787f2c29caf52614",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 9,
+      "NotMentioned": 7
+    }
+  },
+  {
+    "doc_id": "nda003",
+    "dataset_id": 88,
+    "title": "DBT%20Mutual%20NDA.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.databoiler.com/index_htm_files/DBT%20Mutual%20NDA.pdf",
+    "date": null,
+    "path": "nda003.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1077,
+    "character_count": 7503,
+    "sha256_utf8": "c96bfb12addbdb0952834346d4efe6fa1afff775f5246b8819d30e4d46a23169",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 7,
+      "NotMentioned": 7
+    }
+  },
+  {
+    "doc_id": "nda004",
+    "dataset_id": 89,
+    "title": "Data Use Agreement New York City.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.astho.org/Programs/Infectious-Disease/Healthcare-Associated-Infections/Electronic-Health-Records/Toolkit/Data-Use-Agreement-New-York-City/",
+    "date": null,
+    "path": "nda004.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 3755,
+    "character_count": 23380,
+    "sha256_utf8": "3d830d33723fdde4bfb52cf398295b597b9e5b61814641b9d93b6996a846dc00",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 7,
+      "NotMentioned": 9
+    }
+  },
+  {
+    "doc_id": "nda005",
+    "dataset_id": 91,
+    "title": "Dealer-Pay-NDA-4.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.dealer-pay.com/wp-content/uploads/2018/06/Dealer-Pay-NDA-4.pdf",
+    "date": null,
+    "path": "nda005.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2063,
+    "character_count": 14234,
+    "sha256_utf8": "e8d627b243fb6e22e36374bc403d90571f540c7401b7c1d07dc0d4ebe2eadbcf",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 9,
+      "NotMentioned": 6
+    }
+  },
+  {
+    "doc_id": "nda006",
+    "dataset_id": 92,
+    "title": "Disclosure documents.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.sourcederbyshire.co.uk/download-document/1078",
+    "date": null,
+    "path": "nda006.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1656,
+    "character_count": 10209,
+    "sha256_utf8": "ae35501da9b99a5169f1278e4d7e6748cffaa182b1ccfaba065f679cdae5ad92",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 10,
+      "NotMentioned": 5
+    }
+  },
+  {
+    "doc_id": "nda007",
+    "dataset_id": 93,
+    "title": "DoiT-ICN-NonDisclosure-Agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www2.illinois.gov/icn/services/institutions/Documents/DoiT-ICN-NonDisclosure-Agreement.pdf",
+    "date": null,
+    "path": "nda007.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 543,
+    "character_count": 3519,
+    "sha256_utf8": "e063b664ecf05d00ee38a68e5c29959049d2e4456f188e5c8075b3d54a06457a",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 7,
+      "NotMentioned": 8
+    }
+  },
+  {
+    "doc_id": "nda008",
+    "dataset_id": 94,
+    "title": "EFCAConfidentialityAgreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://efca.com.au/wp-content/pdfs/EFCAConfidentialityAgreement.pdf",
+    "date": null,
+    "path": "nda008.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 992,
+    "character_count": 6384,
+    "sha256_utf8": "bb61871a9162d3dd50d148b378286a79d3dece7463a899bc705fbcd28f0cfc0e",
+    "original_label_counts": {
+      "Contradiction": 4,
+      "Entailment": 7,
+      "NotMentioned": 6
+    }
+  },
+  {
+    "doc_id": "nda009",
+    "dataset_id": 95,
+    "title": "Eskom%20Template%20Confidentiality%20and%20Non-disclosure%20Agreement%20Rev%204%20Effective%20August%202017_11.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://tenderbulletins.co.za/files/Eskom%20Template%20Confidentiality%20and%20Non-disclosure%20Agreement%20Rev%204%20Effective%20August%202017_11.pdf",
+    "date": null,
+    "path": "nda009.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2893,
+    "character_count": 19009,
+    "sha256_utf8": "8dc0a9679b4184b334e6b0dad03d5a65a1f987a23515570067327befd16838ae",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 10,
+      "NotMentioned": 4
+    }
+  },
+  {
+    "doc_id": "nda010",
+    "dataset_id": 96,
+    "title": "contrato_ingles_corporativo_mal.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.eiranova.com/wp-content/uploads/2017/03/contrato_ingles_corporativo_mal.pdf",
+    "date": null,
+    "path": "nda010.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1240,
+    "character_count": 8179,
+    "sha256_utf8": "e5750df1cd3f2a4cb6206c558bd47555e86d4806d7a315452e669b8e3ae68551",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 6,
+      "NotMentioned": 8
+    }
+  },
+  {
+    "doc_id": "nda011",
+    "dataset_id": 98,
+    "title": "document_viewer.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.thebluemountains.ca/document_viewer.cfm?doc=21",
+    "date": null,
+    "path": "nda011.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1594,
+    "character_count": 10259,
+    "sha256_utf8": "e6d64f6382e25cc6b961d5fe132eca0b44b426dbdca378e634f5d127d4c6e1d5",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 8,
+      "NotMentioned": 6
+    }
+  },
+  {
+    "doc_id": "nda012",
+    "dataset_id": 100,
+    "title": "epsteen_nda.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://epsteen.com/site/assets/files/1334/epsteen_nda.pdf",
+    "date": null,
+    "path": "nda012.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 930,
+    "character_count": 6476,
+    "sha256_utf8": "09364a4fdc1e1088018d35d1e3f80ed03016d852ff76bfb3f027ee27611b1c07",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 5,
+      "NotMentioned": 11
+    }
+  },
+  {
+    "doc_id": "nda013",
+    "dataset_id": 101,
+    "title": "EUNCL_NDA_2016.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.euncl.eu/working-with-us/submission-procedure/EUNCL_NDA_2016.pdf?m=1458234633",
+    "date": null,
+    "path": "nda013.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1634,
+    "character_count": 11233,
+    "sha256_utf8": "e963e96a123373835191d0b54210754b4309cf829cadc60c3dea8701828127bf",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 10,
+      "NotMentioned": 4
+    }
+  },
+  {
+    "doc_id": "nda014",
+    "dataset_id": 102,
+    "title": "Evelozcity%20OESA%20NDA.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.oesa.org/sites/default/files/page/Evelozcity%20OESA%20NDA.pdf",
+    "date": null,
+    "path": "nda014.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1153,
+    "character_count": 7850,
+    "sha256_utf8": "342cbc0e10cdda7227ef401765cc90656b24cf3637a01bcaf1121938a5458acd",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 8,
+      "NotMentioned": 6
+    }
+  },
+  {
+    "doc_id": "nda015",
+    "dataset_id": 103,
+    "title": "Example-Mutual-Non-Disclosure-Agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/592212/Example-Mutual-Non-Disclosure-Agreement.pdf",
+    "date": null,
+    "path": "nda015.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 567,
+    "character_count": 3574,
+    "sha256_utf8": "c261ba7259612316cf5a48e2bdfdc3e1fb01d2ef2c478c63a2c0f2576c9637bb",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 7,
+      "NotMentioned": 9
+    }
+  },
+  {
+    "doc_id": "nda016",
+    "dataset_id": 104,
+    "title": "Example-One-Way-Non-Disclosure-Agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/606993/Example-One-Way-Non-Disclosure-Agreement.pdf",
+    "date": null,
+    "path": "nda016.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 558,
+    "character_count": 3713,
+    "sha256_utf8": "abe7f6af9f67ccf7a8b7c7b6873d5ed700eff94f2aeb336af60d4be522f7a3f8",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 7,
+      "NotMentioned": 9
+    }
+  },
+  {
+    "doc_id": "nda017",
+    "dataset_id": 105,
+    "title": "ExcelerateStandardNDAFormat.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://itarhelp.com/pdfdownloads/ExcelerateStandardNDAFormat.pdf",
+    "date": null,
+    "path": "nda017.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1663,
+    "character_count": 10715,
+    "sha256_utf8": "48730c8d5d8e8a3c67cf301b8da0a8cfc26652834cc3d8091c8f95e7b87000be",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 13,
+      "NotMentioned": 3
+    }
+  },
+  {
+    "doc_id": "nda018",
+    "dataset_id": 106,
+    "title": "FELLCNDAStandardAgreement-22015.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://flixentertainmentgroup.com/wp-content/uploads/2015/01/FELLCNDAStandardAgreement-22015.pdf",
+    "date": null,
+    "path": "nda018.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1552,
+    "character_count": 10763,
+    "sha256_utf8": "23c83218fe2542d19a6c4798a00385351a0cf3f9002f5a2f76e01d894c078298",
+    "original_label_counts": {
+      "Contradiction": 4,
+      "Entailment": 8,
+      "NotMentioned": 5
+    }
+  },
+  {
+    "doc_id": "nda019",
+    "dataset_id": 108,
+    "title": "FNHA-2019RFP-02-NDA-form.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.fnha.ca/Documents/FNHA-2019RFP-02-NDA-form.pdf",
+    "date": null,
+    "path": "nda019.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 723,
+    "character_count": 5217,
+    "sha256_utf8": "14806d16eaf7837a82cd975ef5f442a84552bb341255aa4f983d2bfa9d2380a5",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 7,
+      "NotMentioned": 8
+    }
+  },
+  {
+    "doc_id": "nda020",
+    "dataset_id": 109,
+    "title": "FSMAApprovedConfidentiality-MutualDistributor-FSMA4002.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.fsmaonline.com/assets/docs/FSMAApprovedConfidentiality-MutualDistributor-FSMA4002.pdf",
+    "date": null,
+    "path": "nda020.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1764,
+    "character_count": 12079,
+    "sha256_utf8": "88ea01b88b694e57dcd3da0ee6068ebbf09acbf6ce85ad12c078eeff9adb8fed",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 10,
+      "NotMentioned": 5
+    }
+  },
+  {
+    "doc_id": "nda021",
+    "dataset_id": 110,
+    "title": "Facility-Tour-Confidentiality-and-Non-Disclosure.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.swmoa.org/wp-content/uploads/Facility-Tour-Confidentiality-and-Non-Disclosure.pdf",
+    "date": null,
+    "path": "nda021.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 364,
+    "character_count": 2675,
+    "sha256_utf8": "e7e6f0f1779f51b4f99337ff630d44b7dfa7beaa0b34a9f8b2eca514ac09ae5a",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "NotMentioned": 15
+    }
+  },
+  {
+    "doc_id": "nda022",
+    "dataset_id": 111,
+    "title": "Florida-Non-Disclosure-Agreement-NDA-Template.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://eforms.com/images/2018/02/Florida-Non-Disclosure-Agreement-NDA-Template.pdf",
+    "date": null,
+    "path": "nda022.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 721,
+    "character_count": 5076,
+    "sha256_utf8": "668182d7937d5d872e7b5c8bb93ddb6178cfa711f8c9d70aa0bc71be79a21c1f",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 13,
+      "NotMentioned": 2
+    }
+  },
+  {
+    "doc_id": "nda023",
+    "dataset_id": 112,
+    "title": "Focus-Group-APIC-Seattle-Confidentiality-Agreement-031115.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.kenall.com/Kenall-Files/HTML-Images/PDFs/Focus-Group-APIC-Seattle-Confidentiality-Agreement-031115.pdf",
+    "date": null,
+    "path": "nda023.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 444,
+    "character_count": 2907,
+    "sha256_utf8": "d5017321972e0e683aa327e986cb708d14ea1e3e7f203561b3800924872db168",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 2,
+      "NotMentioned": 13
+    }
+  },
+  {
+    "doc_id": "nda024",
+    "dataset_id": 113,
+    "title": "FormEConfidentialityandNon.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.mccc.edu/nursing/documents/FormEConfidentialityandNon.pdf",
+    "date": null,
+    "path": "nda024.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1561,
+    "character_count": 10439,
+    "sha256_utf8": "171c590cc9a6acb55a63a8f9dc02d1ec559ce1fa92e345efc9a206f32ca739e1",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 12,
+      "NotMentioned": 2
+    }
+  },
+  {
+    "doc_id": "nda025",
+    "dataset_id": 114,
+    "title": "GSAOP0309-Non-disclosure-agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.gsa.europa.eu/sites/default/files/procurement/GSAOP0309-Non-disclosure-agreement.pdf",
+    "date": null,
+    "path": "nda025.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2416,
+    "character_count": 15990,
+    "sha256_utf8": "ee3f454ad77f8c4b3569e55ceaee613b3d7d9397ffe35897c4d48a585bf42263",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 8,
+      "NotMentioned": 8
+    }
+  },
+  {
+    "doc_id": "nda026",
+    "dataset_id": 115,
+    "title": "GTC_CEII_Non_Disclosure_Agmt_05111_revised.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.oatioasis.com/GTC/GTCdocs/GTC_CEII_Non_Disclosure_Agmt_05111_revised.pdf",
+    "date": null,
+    "path": "nda026.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1962,
+    "character_count": 13860,
+    "sha256_utf8": "028d0552a589ba3cc0b35f207472daf976f0d211f3b09e62e2ca6019503768f4",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 10,
+      "NotMentioned": 4
+    }
+  },
+  {
+    "doc_id": "nda027",
+    "dataset_id": 116,
+    "title": "Geheimhaltungsvereinbarung_Abschlussarbeiten_HFU_englisch.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.hs-furtwangen.de/fileadmin/Redaktion/Share/Formulare/Geheimhaltungsvereinbarung_Abschlussarbeiten_HFU_englisch.pdf",
+    "date": null,
+    "path": "nda027.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 817,
+    "character_count": 5254,
+    "sha256_utf8": "0f91b1dfdd771f4f5c1eab5fe5cb1ad4eeb41f14d324aa6e6213bc2a2b09787d",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 4,
+      "NotMentioned": 12
+    }
+  },
+  {
+    "doc_id": "nda028",
+    "dataset_id": 118,
+    "title": "GreenStorm%20NDCSC.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.greenstorm.com.au/PDF/GreenStorm%20NDCSC.pdf",
+    "date": null,
+    "path": "nda028.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1592,
+    "character_count": 10967,
+    "sha256_utf8": "b4d8826bb1fd902812d67ae8f1effd3276fe6a54eee264a96d23bd9c9c08019d",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 3,
+      "NotMentioned": 12
+    }
+  },
+  {
+    "doc_id": "nda029",
+    "dataset_id": 119,
+    "title": "Grindrod%20SA%20Confidentiality%20and%20Non-Disclosure%20Undertaking.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.grindrod.com/Uploads/Grindrod%20SA%20Confidentiality%20and%20Non-Disclosure%20Undertaking.pdf",
+    "date": null,
+    "path": "nda029.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 771,
+    "character_count": 5289,
+    "sha256_utf8": "b9b7a580c0b5acfddc732d5cf745f4f4eae81eaa74f2dc5f784cddd68cfcdddf",
+    "original_label_counts": {
+      "Contradiction": 4,
+      "Entailment": 4,
+      "NotMentioned": 9
+    }
+  },
+  {
+    "doc_id": "nda030",
+    "dataset_id": 120,
+    "title": "HALO-NDA.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.haloelectronics.com/pdf/HALO-NDA.pdf",
+    "date": null,
+    "path": "nda030.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 527,
+    "character_count": 4062,
+    "sha256_utf8": "46b0266ae4211fdd1af90eb0393648b8ce2e5914c277140a91d4372b5cbdde26",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 7,
+      "NotMentioned": 8
+    }
+  },
+  {
+    "doc_id": "nda031",
+    "dataset_id": 121,
+    "title": "eulerhermes-nda.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.eulerhermes.com/content/dam/onemarketing/ehndbx/common/united-states/documents/other/eulerhermes-nda.pdf",
+    "date": null,
+    "path": "nda031.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 936,
+    "character_count": 6110,
+    "sha256_utf8": "90536a2f55a6750f9ccfe59a7c35ae62b10ae37a638a0a063cea25e7a702832c",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 8,
+      "NotMentioned": 7
+    }
+  },
+  {
+    "doc_id": "nda032",
+    "dataset_id": 122,
+    "title": "example-NDA-one-way-short-form-2012-1.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.newleaflaw.co.uk/wp-content/uploads/2012/04/example-NDA-one-way-short-form-2012-1.pdf",
+    "date": null,
+    "path": "nda032.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 555,
+    "character_count": 3584,
+    "sha256_utf8": "f4ec0b08cfc6b10a8a99462911341fef7f8ba0c9c8956795d5093072766b3b85",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 5,
+      "NotMentioned": 10
+    }
+  },
+  {
+    "doc_id": "nda033",
+    "dataset_id": 123,
+    "title": "for-41-supplier-confidentiality-agreement-and-non-disclosure-agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.gov.mb.ca/housing/pubs/procurement/for-41-supplier-confidentiality-agreement-and-non-disclosure-agreement.pdf",
+    "date": null,
+    "path": "nda033.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 265,
+    "character_count": 1858,
+    "sha256_utf8": "0f6fe4d090218db04ed5c241f351fb863e82689e0954c5fbfc69c46df5a3b1ec",
+    "original_label_counts": {
+      "Contradiction": 1,
+      "Entailment": 5,
+      "NotMentioned": 11
+    }
+  },
+  {
+    "doc_id": "nda034",
+    "dataset_id": 124,
+    "title": "form_NondisclosureBlanket.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.rochester.edu/orpa/_assets/pdf/form_NondisclosureBlanket.pdf",
+    "date": null,
+    "path": "nda034.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 756,
+    "character_count": 4916,
+    "sha256_utf8": "d6dc896b12339dd324ff06598f469087b51f49b378572fedf074bb751a912c62",
+    "original_label_counts": {
+      "Entailment": 9,
+      "NotMentioned": 8
+    }
+  },
+  {
+    "doc_id": "nda035",
+    "dataset_id": 125,
+    "title": "HNBA-2017-18-Confidentiality-Agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://hnba.com/wp-content/uploads/2017/07/HNBA-2017-18-Confidentiality-Agreement.pdf",
+    "date": null,
+    "path": "nda035.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1503,
+    "character_count": 9781,
+    "sha256_utf8": "2a748cb1888853a0f5bf6dccc7f8b2e0c2fc0ec303e3349ae24af04181485c58",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 10,
+      "NotMentioned": 4
+    }
+  },
+  {
+    "doc_id": "nda036",
+    "dataset_id": 126,
+    "title": "IBC-PMS-NDA-agreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://www.hcaiinfo.ca/Health-Care-Facility/documents/PMS/IBC-PMS-NDA-agreement.pdf",
+    "date": null,
+    "path": "nda036.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2998,
+    "character_count": 19717,
+    "sha256_utf8": "3c55c524fdb02d8a9a40d321c7f139d35bcc02ce4f4ac78b8dcd24965ebdc5b2",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 11,
+      "NotMentioned": 4
+    }
+  },
+  {
+    "doc_id": "nda037",
+    "dataset_id": 128,
+    "title": "IGC-Non-Disclosure-Agreement-LSE-Sample.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.theigc.org/wp-content/uploads/2016/12/IGC-Non-Disclosure-Agreement-LSE-Sample.pdf",
+    "date": null,
+    "path": "nda037.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2556,
+    "character_count": 17105,
+    "sha256_utf8": "209e9849fee114a9608d2b3804608ae25f514508875c66adf981daba2259e438",
+    "original_label_counts": {
+      "Contradiction": 2,
+      "Entailment": 10,
+      "NotMentioned": 5
+    }
+  },
+  {
+    "doc_id": "nda038",
+    "dataset_id": 130,
+    "title": "INFOMAGNET%20NDA.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "https://www.infomagnet.com/sites/default/files/INFOMAGNET%20NDA.pdf",
+    "date": null,
+    "path": "nda038.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 1169,
+    "character_count": 8285,
+    "sha256_utf8": "2dce30f2633692f12a986e8961ff4d60831333f2347d618bdaa79a21f01fbcbd",
+    "original_label_counts": {
+      "Contradiction": 5,
+      "Entailment": 9,
+      "NotMentioned": 3
+    }
+  },
+  {
+    "doc_id": "nda039",
+    "dataset_id": 131,
+    "title": "IPTK-CO-MutualNon-DisclosureAgreement.pdf",
+    "source": "ContractNLI (Koreeda & Manning, 2021)",
+    "url": "http://cobaltlaw.com/wp-content/uploads/IPTK-CO-MutualNon-DisclosureAgreement.pdf",
+    "date": null,
+    "path": "nda039.txt",
+    "source_split": "train",
+    "source_document_type": "search-pdf",
+    "word_count": 2061,
+    "character_count": 13539,
+    "sha256_utf8": "5c11c09af1308351085efdd5fb47029440881010622ed3bb08198954181b7ed7",
+    "original_label_counts": {
+      "Contradiction": 3,
+      "Entailment": 9,
+      "NotMentioned": 5
+    }
+  }
+]

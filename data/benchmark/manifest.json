@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "review": "Source offsets and label rationales checked. Independent team review pending.",
+  "files": {
+    "test.json": "4fd5ae406043cfb1d168b9e21a6e47818599bd9fd8df60b65c00a4f1124261a7",
+    "development.json": "858e0af34fd848218bb2cbecc60eadd7260286a849fcac92c14af7df3fa77543"
+  }
+}

@@ -1,0 +1,13 @@
+Targeted consistency checks for independent review
+
+These spot checks compare saved outputs with their cited passages and audit entries. They preserve the original predictions, frozen labels, and automated scores. They are separate from the 10-claim independent human audit.
+
+test-021 · nda020 · Single-agent RAG. The model chose Supported even though its rationale explicitly includes the need-to-know and confidentiality conditions. The automated audit note says the rationale omits those conditions. The output and the cited clause supply them. The benchmark discrepancy is the verdict’s treatment of the material qualification, and the audit note is inconsistent with the stored rationale.
+
+test-030 · nda030 · DebateRAG. Its cited employee exception limits sharing to employees directly involved in the evaluation. The automated audit note says the conditional reading is grounded, but one assertion grade marks that same reading unsupported. Review the assertion label against nda030_chunk_001 and the independent human rubric.
+
+test-008 · nda007 · Zero-shot. The answer describes the absence of agreement text in its prompt. The auditor counts this limitation as an unsupported contract assertion and points to the Illinois clause in the full agreement. Distinguish claims about the contract from descriptions of the model’s access to evidence when interpreting the unsupported-assertion metric.
+
+test-006 · nda005 · DebateRAG. The frozen label reflects the independent-development exclusion. The Judge cited nda005_chunk_009, which also deems data developed for services or testing confidential in the absence of a mutually acceptable written agreement. An independent reviewer should resolve whether that special clause qualifies the claim’s wording. The published metrics retain the frozen label.
+
+Exploratory refinements for a future run. Constrain zero-shot citations to an empty list in its response schema. Separate factual contract assertions from statements about input visibility in the audit rubric. Resolve the flagged scope and conditional-label cases with blinded human reviewers before re-freezing any revised benchmark.

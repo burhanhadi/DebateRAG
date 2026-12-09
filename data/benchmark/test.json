@@ -1,0 +1,594 @@
+[
+  {
+    "claim_id": "test-001",
+    "target_doc_id": "nda000",
+    "dataset_id": 34,
+    "claim": "The recipient may disclose confidential information to another party with the discloser’s prior written consent.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "Section 2.3.1 expressly permits that disclosure with prior written consent.",
+    "gold_evidence": [
+      {
+        "start": 2478,
+        "end": 2536,
+        "text": "Any other party with the Discloser’s prior written consent"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-002",
+    "target_doc_id": "nda001",
+    "dataset_id": 86,
+    "claim": "The mentor may use confidential information to review, assess and help develop participants’ ideas.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "Section 5 gives precisely that purpose for the mentor’s use.",
+    "gold_evidence": [
+      {
+        "start": 8534,
+        "end": 8666,
+        "text": "Mentor shall not use any Confidential Information for any purpose except to review, assess and help develop the Participants´ Ideas."
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-003",
+    "target_doc_id": "nda002",
+    "dataset_id": 87,
+    "claim": "A participating entity may use and internally share confidential information as necessary in response to an actual or threatened cyber emergency that places its systems at risk.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "The emergency provision permits this limited internal use.",
+    "gold_evidence": [
+      {
+        "start": 4157,
+        "end": 4401,
+        "text": "a Participating Entity may use and internally share Confidential Information as deemed necessary to respond to an actual or threatened cyber emergency that places, or has the potential to place, the Participating Entity’s cyber systems at risk."
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-004",
+    "target_doc_id": "nda003",
+    "dataset_id": 88,
+    "claim": "Information independently developed by the recipient without access to the discloser’s information is excluded.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "The independent-development exception requires lack of access.",
+    "gold_evidence": [
+      {
+        "start": 2390,
+        "end": 2488,
+        "text": "is independently developed by Receiving Party without access to the Disclosing Party’s information"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-005",
+    "target_doc_id": "nda004",
+    "dataset_id": 89,
+    "claim": "DOHMH may terminate without cause on 15 days’ written notice to the data recipient.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "The termination clause specifies the party, lack of cause requirement, and notice period.",
+    "gold_evidence": [
+      {
+        "start": 2285,
+        "end": 2422,
+        "text": "Termination by DOHMH without Cause. DOHMH may terminate this Agreement at any time by providing 15 days written notice to Data Recipient."
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-006",
+    "target_doc_id": "nda005",
+    "dataset_id": 91,
+    "claim": "Information independently developed without using confidential information falls outside the confidentiality definition.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "The exclusion expressly applies to independent development without use.",
+    "gold_evidence": [
+      {
+        "start": 3362,
+        "end": 3453,
+        "text": "information that is independently developed without the use of any Confidential Information"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-007",
+    "target_doc_id": "nda006",
+    "dataset_id": 92,
+    "claim": "The agreement requires at least reasonable security measures and care to prevent unauthorized disclosure.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "The confidentiality provision imposes this minimum standard.",
+    "gold_evidence": [
+      {
+        "start": 2160,
+        "end": 2230,
+        "text": "in no event less than reasonable security measures and reasonable care"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-008",
+    "target_doc_id": "nda007",
+    "dataset_id": 93,
+    "claim": "Illinois law governs the agreement.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "Section 4 names Illinois as the governing law.",
+    "gold_evidence": [
+      {
+        "start": 2407,
+        "end": 2476,
+        "text": "This Agreement shall be governed by the laws of the State of Illinois"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-009",
+    "target_doc_id": "nda008",
+    "dataset_id": 94,
+    "claim": "Copies made of confidential information belong to the disclosing party.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "The copies clause expressly vests ownership of copies in the discloser.",
+    "gold_evidence": [
+      {
+        "start": 2547,
+        "end": 2608,
+        "text": "all copies made shall be the property of the disclosing party"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-010",
+    "target_doc_id": "nda009",
+    "dataset_id": 95,
+    "claim": "The definition of confidential information includes know-how and trade secrets.",
+    "gold_verdict": "SUPPORTED",
+    "gold_rationale": "Section 5 lists both as examples.",
+    "gold_evidence": [
+      {
+        "start": 2666,
+        "end": 2745,
+        "text": "technical, commercial or financial information;\n5.2. know-how and trade secrets"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-011",
+    "target_doc_id": "nda010",
+    "dataset_id": 96,
+    "claim": "The agreement automatically expires one year after its effective date.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "Clause 3 instead describes the agreement as a perpetual guarantee.",
+    "gold_evidence": [
+      {
+        "start": 3073,
+        "end": 3135,
+        "text": "The Agreement is a perpetual guarantee from its effective date"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-012",
+    "target_doc_id": "nda011",
+    "dataset_id": 98,
+    "claim": "The provider can share the Town’s information with employees who have no project-related need to know.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "Clause 2 requires a clear need to know for the disclosure purpose.",
+    "gold_evidence": [
+      {
+        "start": 2337,
+        "end": 2425,
+        "text": "only to such of its officers, employees and representatives as have a clear need to know"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-013",
+    "target_doc_id": "nda012",
+    "dataset_id": 100,
+    "claim": "The buyer may contact the seller’s employees about the business without prior written consent.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "The agreement prohibits this contact without prior written consent from the seller.",
+    "gold_evidence": [
+      {
+        "start": 2513,
+        "end": 2605,
+        "text": "landlords, employees, suppliers or customers except upon the prior written consent of Seller"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-014",
+    "target_doc_id": "nda013",
+    "dataset_id": 101,
+    "claim": "The stated disclosure period is six months.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "The agreement header explicitly gives 12 months.",
+    "gold_evidence": [
+      {
+        "start": 16,
+        "end": 44,
+        "text": "Disclosure Period: 12 months"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-015",
+    "target_doc_id": "nda014",
+    "dataset_id": 102,
+    "claim": "The agreement expressly excludes nonpublic information about prototype vehicles presented at the meeting.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "The agreement expressly includes nonpublic information about those prototypes.",
+    "gold_evidence": [
+      {
+        "start": 846,
+        "end": 977,
+        "text": "information about the prototype vehicles, component parts the and company itself at the Meeting are deemed Confidential Information"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-016",
+    "target_doc_id": "nda015",
+    "dataset_id": 103,
+    "claim": "The agreement gives a recipient an unconditional right to use disclosed information for unrelated purposes.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "Clause 3 requires written agreement for another purpose.",
+    "gold_evidence": [
+      {
+        "start": 1048,
+        "end": 1149,
+        "text": "for any purpose except the Purpose, without first obtaining the written agreement of the other party."
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-017",
+    "target_doc_id": "nda016",
+    "dataset_id": 104,
+    "claim": "The agreement grants the recipient a general licence to the discloser’s intellectual property.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "Clause 7 denies such a licence and preserves only copying for the stated purpose.",
+    "gold_evidence": [
+      {
+        "start": 2333,
+        "end": 2583,
+        "text": "Neither this Agreement nor the supply of any information grants the Recipient any licence, interest or right in respect of any intellectual property rights of the Discloser except the right to copy the Confidential Information solely for the Purpose."
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-018",
+    "target_doc_id": "nda017",
+    "dataset_id": 105,
+    "claim": "The default confidentiality period in paragraph 4 is ten years from the effective date.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "Paragraph 4 sets a three-year period subject to its listed exceptions.",
+    "gold_evidence": [
+      {
+        "start": 2708,
+        "end": 2809,
+        "text": "shall for a period of three (3) years from the effective date of this Agreement be held in confidence"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-019",
+    "target_doc_id": "nda018",
+    "dataset_id": 106,
+    "claim": "The recipient may use the confidential information for any commercial purpose.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "The permitted use is limited to evaluating interest in discussing business opportunities.",
+    "gold_evidence": [
+      {
+        "start": 2016,
+        "end": 2167,
+        "text": "Confidential Information shall be used by Recipient only for purposes of evaluating whether it might have interest in discussing Business Opportunities"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-020",
+    "target_doc_id": "nda019",
+    "dataset_id": 108,
+    "claim": "The document selects Ontario law for the agreement.",
+    "gold_verdict": "REFUTED",
+    "gold_rationale": "The choice-of-law text expressly selects British Columbia.",
+    "gold_evidence": [
+      {
+        "start": 4335,
+        "end": 4424,
+        "text": "governed by and construed in accordance with the laws of the Province of British Columbia"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-021",
+    "target_doc_id": "nda020",
+    "dataset_id": 109,
+    "claim": "The recipient may give confidential information to its advisers.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Advisers may receive it only when they need it for the permitted purpose and are required to keep it confidential.",
+    "gold_evidence": [
+      {
+        "start": 4619,
+        "end": 4860,
+        "text": "its employees, representatives, advisors and agents who have a need to know such information in connection with assisting Recipient for the purposes set forth in paragraph 2(b) above and who are required to keep such information confidential"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-022",
+    "target_doc_id": "nda021",
+    "dataset_id": 110,
+    "claim": "A visitor can take equipment off the premises.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "The equipment can be removed if Hydranautics gives written consent.",
+    "gold_evidence": [
+      {
+        "start": 1631,
+        "end": 1745,
+        "text": "will not remove any document, equipment or other materials from the premises without Hydranautics’ written consent"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-023",
+    "target_doc_id": "nda022",
+    "dataset_id": 111,
+    "claim": "A party can copy confidential information for its own benefit.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "The own-benefit clause requires written approval of the other party.",
+    "gold_evidence": [
+      {
+        "start": 3225,
+        "end": 3347,
+        "text": "without the written approval of the other Party, publish, copy, or use the Confidential Information for their sole benefit"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-024",
+    "target_doc_id": "nda024",
+    "dataset_id": 113,
+    "claim": "The recipient can use the information for purposes outside its PHCS business relationship.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Other purposes require PHCS’s prior written consent.",
+    "gold_evidence": [
+      {
+        "start": 4073,
+        "end": 4166,
+        "text": "other than for its business relationship with PHCS, without the prior written consent of PHCS"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-025",
+    "target_doc_id": "nda025",
+    "dataset_id": 114,
+    "claim": "The recipient can disclose confidential information to someone who is not an authorised third party.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "This disclosure requires the GSA’s prior written authorisation.",
+    "gold_evidence": [
+      {
+        "start": 5044,
+        "end": 5156,
+        "text": "to persons or parties who are not Authorised Third Parties, unless the GSA gives its prior written authorisation"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-026",
+    "target_doc_id": "nda026",
+    "dataset_id": 115,
+    "claim": "The recipient can disclose the CEII itself to another individual.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "The other individual has to be approved to receive that same CEII.",
+    "gold_evidence": [
+      {
+        "start": 6225,
+        "end": 6333,
+        "text": "may not disclose CEII to another individual unless that individual is an approved Recipient of the same CEII"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-027",
+    "target_doc_id": "nda027",
+    "dataset_id": 116,
+    "claim": "The parties can make confidential information received under the agreement available to third parties.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Prior consent is required. The clause also counts related companies as third parties.",
+    "gold_evidence": [
+      {
+        "start": 903,
+        "end": 992,
+        "text": "not to make available to third parties without prior consent any confidential information"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-028",
+    "target_doc_id": "nda028",
+    "dataset_id": 118,
+    "claim": "A signatory can exploit advantages derived from the information in its own business.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "It needs a new agreement with all the other signatories.",
+    "gold_evidence": [
+      {
+        "start": 2023,
+        "end": 2211,
+        "text": "shall not use any advantages derivable from such information in its own business or affairs, unless the same is done pursuant to a new agreement with all other signatories to this document"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-029",
+    "target_doc_id": "nda029",
+    "dataset_id": 119,
+    "claim": "The vendor can disclose Grindrod’s confidential information to another person.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Prior written authorization from Grindrod is required.",
+    "gold_evidence": [
+      {
+        "start": 4220,
+        "end": 4336,
+        "text": "not to disclose such Confidential Information to any person without the prior written authorization from Grindrod SA"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-030",
+    "target_doc_id": "nda030",
+    "dataset_id": 120,
+    "claim": "The recipient can distribute HALO’s information to its employees.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Only employees directly involved in the evaluation qualify.",
+    "gold_evidence": [
+      {
+        "start": 1356,
+        "end": 1447,
+        "text": "except to it’s employees who will be directly involved in the evaluation of the information"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-031",
+    "target_doc_id": "nda031",
+    "dataset_id": 121,
+    "claim": "Euler Hermes can share the confidential information with its contractors.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Contractor disclosure is restricted to the stated purpose.",
+    "gold_evidence": [
+      {
+        "start": 1867,
+        "end": 2024,
+        "text": "may disclose the Confidential Information only to its Affiliates, employees, contractors, or consultants for the Purpose described above and no other purpose"
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-032",
+    "target_doc_id": "nda011",
+    "dataset_id": 98,
+    "claim": "The provider can share the Town’s information internally with representatives.",
+    "gold_verdict": "CONDITIONAL",
+    "gold_rationale": "Representatives must need to know for the disclosure purpose, and the provider must obtain written confidentiality assurances.",
+    "gold_evidence": [
+      {
+        "start": 2337,
+        "end": 2663,
+        "text": "only to such of its officers, employees and representatives as have a clear need to know in order to accomplish the purposes for which such Confidential Information has been disclosed to the Provider and shall obtain written assurances from such officers, employees and representatives to maintain the confidentiality thereof."
+      }
+    ],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-033",
+    "target_doc_id": "nda003",
+    "dataset_id": 88,
+    "claim": "The agreement specifies an annual minimum cybersecurity insurance coverage of USD 2 million.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The agreement does not establish that insurance obligation or coverage amount.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-034",
+    "target_doc_id": "nda007",
+    "dataset_id": 93,
+    "claim": "The vendor must make an annual audit report available in January.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The agreement does not establish an annual audit report or January deadline.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-035",
+    "target_doc_id": "nda010",
+    "dataset_id": 96,
+    "claim": "The parties must pay project commissions in euros.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The agreement does not establish a currency for project commissions.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-036",
+    "target_doc_id": "nda015",
+    "dataset_id": 103,
+    "claim": "The recipient must notify the discloser by telephone within six hours of a suspected data breach.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The agreement does not establish that method or deadline for a suspected breach.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-037",
+    "target_doc_id": "nda019",
+    "dataset_id": 108,
+    "claim": "The winning consultant must post a fixed CAD 25,000 performance bond.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The NDA does not establish a performance bond amount.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-038",
+    "target_doc_id": "nda023",
+    "dataset_id": 112,
+    "claim": "The agreement fixes participant compensation at USD 100.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The participant acknowledges sufficient compensation, but its amount is not stated.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-039",
+    "target_doc_id": "nda024",
+    "dataset_id": 113,
+    "claim": "The recipient must use AES-256 encryption for all stored confidential information.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "The agreement requires reasonable precautions but does not establish that encryption standard.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  },
+  {
+    "claim_id": "test-040",
+    "target_doc_id": "nda028",
+    "dataset_id": 118,
+    "claim": "The agreement names a particular arbitration provider for fee disputes.",
+    "gold_verdict": "INSUFFICIENT_INFORMATION",
+    "gold_rationale": "It does not name a particular arbitration provider for fee disputes.",
+    "gold_evidence": [],
+    "annotation_source": "project-authored from restored ContractNLI text"
+  }
+]

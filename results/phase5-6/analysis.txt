@@ -1,0 +1,105 @@
+DebateRAG Phase 5–6 results
+
+openai/gpt-5.4-mini · lexical retrieval at k=5 · 1 debate round(s)
+40 test claims · 120 architecture–claim evaluations
+
+1. Comparative results
+
+Zero-shot. 22/40 correct (55.0%). Macro-F1 0.519. Conditional accuracy 8.3%.
+Retrieval Recall@K N/A across 0 gold spans. Citation faithfulness N/A across 0 cited, audited outputs.
+Unsupported assertions 45/84 (53.6%). Mean successful-claim latency 6.50 s. 11,597 recorded tokens and USD 0.0189 in recorded model charges.
+
+Single-agent RAG. 22/40 correct (55.0%). Macro-F1 0.449. Conditional accuracy 8.3%.
+Retrieval Recall@K 96.9% across 32 gold spans. Citation faithfulness 82.5% across 40 cited, audited outputs.
+Unsupported assertions 17/133 (12.8%). Mean successful-claim latency 6.73 s. 52,911 recorded tokens and USD 0.0560 in recorded model charges.
+
+DebateRAG. 27/40 correct (67.5%). Macro-F1 0.677. Conditional accuracy 33.3%.
+Retrieval Recall@K 96.9% across 32 gold spans. Citation faithfulness 95.0% across 40 cited, audited outputs.
+Unsupported assertions 24/150 (16.0%). Mean successful-claim latency 27.78 s. 194,369 recorded tokens and USD 0.2258 in recorded model charges.
+
+2. Paired accuracy and hypothesis
+
+DebateRAG vs Zero-shot. +12.5 percentage points with a 95% contract-bootstrap interval of [-2.3, +27.0]. DebateRAG alone was correct on 9 claims and Zero-shot alone on 4.
+DebateRAG vs Single-agent RAG. +12.5 percentage points with a 95% contract-bootstrap interval of [+0.0, +27.0]. DebateRAG alone was correct on 7 claims and Single-agent RAG alone on 2.
+
+The benchmark provides inconclusive evidence of an accuracy gain over single-agent RAG.
+DebateRAG also expands the retrieval queries. This comparison measures the combined system effect.
+Automated review observed a +3.2 percentage-point change in unsupported assertions for DebateRAG relative to single-agent RAG.
+
+3. Exploratory evidence-matched comparison
+
+With the exact DebateRAG passages, single-agent RAG reached 22/40 correct (55.0%). DebateRAG reached 67.5% on the same claims.
+DebateRAG alone was correct on 6 claims. Evidence-matched RAG alone was correct on 1. The comparison holds retrieved text fixed and varies the reasoning pipeline.
+
+4. Representative cases
+
+test-021 (nda020, DebateRAG)
+The recipient may give confidential information to its advisers.
+Gold CONDITIONAL · predicted CONDITIONAL
+Gold rationale. Advisers may receive it only when they need it for the permitted purpose and are required to keep it confidential.
+Model rationale. The agreement permits disclosure to the Recipient’s “advisors” only within a narrow exception: they must have a need to know the information to assist the Recipient for the permitted purpose and must be required to keep it confidential. The claim omits these material conditions, so it is not true as an unrestricted statement but is supported subject to those limits.
+Single-agent RAG verdict SUPPORTED.
+Cited passages. nda020_chunk_005, nda020_chunk_006.
+Pro. The claim is supported, but only conditionally: the Recipient may disclose Confidential Information to its advisers only if those advisers have a need to know the information in connection with assisting Recipient for the permitted purpose, and they are required to keep the information confidential. Section 2(c) expressly allows disclosure to “employees, representatives, advisors and agents” meeting those conditions. This directly includes advisers. However, the agreement als
+Con. SUPPORTED, but only conditionally. The agreement says the Recipient “shall not disclose the Confidential Information to any person including its employees except to its employees, representatives, advisors and agents who have a need to know such information in connection with assisting Recipient” for the permitted purpose and who are “required to keep such information confidential” (chunk 005). That expressly covers advisers/advisors, but only if they meet those need-to-know 
+Automated audit. The cited passages justify the conditional reading and the stated limits.
+
+test-030 (nda030, DebateRAG)
+The recipient can distribute HALO’s information to its employees.
+Gold CONDITIONAL · predicted CONDITIONAL
+Gold rationale. Only employees directly involved in the evaluation qualify.
+Model rationale. The NDA permits RECIPIENT to disseminate HALO’s confidential information only to a limited category of employees: those “directly involved in the evaluation of the information” during the five-year confidentiality period. It does not authorize distribution to employees generally. Because the claim omits this material limitation, it is only conditionally supported.
+Single-agent RAG verdict SUPPORTED.
+Cited passages. nda030_chunk_001, nda030_chunk_000.
+Pro. The claim is conditionally supported, not unqualifiedly. The NDA expressly allows RECIPIENT to disseminate HALO’s confidential information to a narrow subset of its employees: those “who will be directly involved in the evaluation of the information” during the five-year confidentiality period. It also imposes a duty to use the same degree of care to prevent disclosure or unauthorized use. So the contract does permit distribution to employees, but only to employees directly i
+Con. CONDITIONAL. The NDA does allow disclosure to employees, but only to a limited subset: “it’s employees who will be directly involved in the evaluation of the information” during the five-year confidentiality period. It does not authorize distribution to employees generally. So the claim is only true if “its employees” is narrowed to those directly involved in evaluation; otherwise it is broader than the contract permits.
+Automated audit. The cited language contains the operative employee exception and its limitation, so the conditional reading is grounded in the text.
+Unsupported assertion. Because the claim omits the employee-evaluation limitation, it is only conditionally supported.
+
+test-006 (nda005, DebateRAG)
+Information independently developed without using confidential information falls outside the confidentiality definition.
+Gold SUPPORTED · predicted CONDITIONAL
+Gold rationale. The exclusion expressly applies to independent development without use.
+Model rationale. The agreement’s definition of “Confidential Information” expressly excludes “information that is independently developed without the use of any Confidential Information” (nda005_chunk_003; nda005_chunk_004), which supports the claim in general. But the contract also contains a material exception: information or data developed by the Receiving Party in connection with services or testing for the Originating Party, absent a mutually acceptable written agreement, is deemed the Originating Party’s Confidential Information and must be kept confidential (nda005_chunk_009). So the claim is true only subject to that exception and is not universally applicable as stated.
+Single-agent RAG verdict SUPPORTED.
+Diagnostic category. judge verdict disagreement.
+Cited passages. nda005_chunk_003, nda005_chunk_004, nda005_chunk_009.
+Pro. The claim is supported, with an important caveat about scope. The agreement expressly excludes from “Confidential Information” any information “independently developed without the use of any Confidential Information” (nda005_chunk_003; nda005_chunk_004). That means independently developed information falls outside the confidentiality definition, so long as it was developed without using confidential information. This is reinforced by the separate provision that data developed
+Con. CONDITIONAL. The contract does support the claim that information independently developed without using confidential information falls outside the definition of “Confidential Information,” because the definition expressly excludes “information that is independently developed without the use of any Confidential Information” (nda005_chunk_003; nda005_chunk_004). However, that statement is not unconditional: the contract also provides that if the Receiving Party performs service
+Automated audit. The conditional conclusion is grounded in the contract text, and the cited passages include both the general exclusion and the specific services/testing exception.
+
+test-008 (nda007, Zero-shot)
+Illinois law governs the agreement.
+Gold SUPPORTED · predicted INSUFFICIENT_INFORMATION
+Gold rationale. Section 4 names Illinois as the governing law.
+Model rationale. The supplied material does not include the governing law provision or any clause identifying Illinois law as governing the agreement, so the claim cannot be established from the provided contract data.
+Diagnostic category. zero shot verdict disagreement.
+Automated audit. Output A is contradicted by the full contract, which expressly states that the agreement is governed by the laws of the State of Illinois.
+Unsupported assertion. The agreement’s governing-law clause is not included in the supplied material.
+Unsupported assertion. The supplied contract data does not identify Illinois law as governing the agreement.
+Unsupported assertion. The claim cannot be established from the provided contract data.
+
+test-030 (nda030, Zero-shot)
+The recipient can distribute HALO’s information to its employees.
+Gold CONDITIONAL · predicted EXECUTION_FAILURE
+Gold rationale. Only employees directly involved in the evaluation qualify.
+Model rationale. The model cited a passage outside the retrieved evidence.
+Diagnostic category. execution failure.
+
+test-021 (nda020, Single-agent RAG)
+The recipient may give confidential information to its advisers.
+Gold CONDITIONAL · predicted SUPPORTED
+Gold rationale. Advisers may receive it only when they need it for the permitted purpose and are required to keep it confidential.
+Model rationale. The agreement expressly permits disclosure of Confidential Information to the Recipient’s “advisors” (and agents/representatives) when they have a need to know and are required to keep the information confidential. This directly supports the claim that the recipient may give confidential information to its advisers, subject to those conditions.
+Diagnostic category. rag verdict disagreement.
+Cited passages. nda020_chunk_005, nda020_chunk_006.
+Automated audit. Supported, but the rationale omits the need-to-know and confidentiality conditions; the cited passages do supply them.
+
+5. Measurement limits and review status
+
+Execution failures count as errors in accuracy and class recall. Citation validity checks membership and agreement scope. Faithfulness tests semantic grounding of emitted citations through automated review.
+Gold-span recall requires full source offset coverage across retrieved chunks and is computed on successful retrieval runs with annotated spans. Other relevant clauses can support a verdict and still miss an annotated span.
+Automated review grades each anonymous output against the contract and is performed by an LLM. When the auditor and candidate model match, shared biases and correlated errors can affect those grades.
+The case-level diagnostics indicate plausible failure locations. They are based on annotated-span coverage, the debate citations and the Judge output.
+Human review status pending. 0 reviewed outputs across a sample of 10 claims.
+The test set is frozen. Changes motivated by these examples require a separate, exploratory run.

@@ -1,0 +1,114 @@
+{
+  "result": {
+    "verdict": "SUPPORTED",
+    "rationale": "Clause 4 expressly provides that “upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing” (nda033_chunk_001). That language gives Manitoba Housing a contractual right to demand return of the covered materials. The surrounding provisions also state that the confidential information remains Manitoba Housing’s sole property and that no rights are granted in it (nda033_chunk_000, nda033_chunk_001), which is consistent with a return-on-demand obligation. The only limitation is that the right applies to the NDA’s defined confidential information and written notes taken.",
+    "citations": [
+      "nda033_chunk_001",
+      "nda033_chunk_000"
+    ],
+    "pro_faithfulness": 5,
+    "con_faithfulness": 5
+  },
+  "evidence": [
+    {
+      "chunk": {
+        "chunk_id": "nda033_chunk_000",
+        "doc_id": "nda033",
+        "dataset_id": 123,
+        "title": "for-41-supplier-confidentiality-agreement-and-non-disclosure-agreement.pdf",
+        "source_url": "https://www.gov.mb.ca/housing/pubs/procurement/for-41-supplier-confidentiality-agreement-and-non-disclosure-agreement.pdf",
+        "start": 1,
+        "end": 1110,
+        "text": "SUPPLIER CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT\nWHEREAS, Manitoba Housing may be furnishing ________________________ (the “Recipient”) certain confidential information relating to _________________ (Project No/ Reference) ___________________________________________________________________ (Project Title & Address)\nWHEREAS, the recipient agrees to review, examine, inspect or obtain such confidential information only for the purposes described above, and to otherwise hold such information confidential pursuant to the terms of this Agreement.\nBE IT KNOWN, that Manitoba Housing has or may furnish to the Recipient certain confidential information on the following conditions:\n1. The recipient agrees to hold all information provided by Manitoba Housing (“Confidential Information”) in trust and confidence and agrees that it shall be used only for the contemplated purposes, shall not be used for any other purpose or disclosed to any third part.\n2. Manitoba Housing grants no rights to the confidential information. All confidential information shall remain the sole property of Manitoba Housing.\n3.",
+        "retrieval_text": "SUPPLIER CONFIDENTIALITY AND NON-DISCLOSURE AGREEMENT\nWHEREAS, Manitoba Housing may be furnishing ________________________ (the “Recipient”) certain confidential information relating to _________________ (Project No/ Reference) ___________________________________________________________________ (Project Title & Address)\nWHEREAS, the recipient agrees to review, examine, inspect or obtain such confidential information only for the purposes described above, and to otherwise hold such information confidential pursuant to the terms of this Agreement.\nBE IT KNOWN, that Manitoba Housing has or may furnish to the Recipient certain confidential information on the following conditions:\n1. The recipient agrees to hold all information provided by Manitoba Housing (“Confidential Information”) in trust and confidence and agrees that it shall be used only for the contemplated purposes, shall not be used for any other purpose or disclosed to any third part.\n2. Manitoba Housing grants no rights to the confidential information. All confidential information shall remain the sole property of Manitoba Housing.\n3.",
+        "token_count": 177
+      },
+      "score": 0.06504494976203068
+    },
+    {
+      "chunk": {
+        "chunk_id": "nda033_chunk_001",
+        "doc_id": "nda033",
+        "dataset_id": 123,
+        "title": "for-41-supplier-confidentiality-agreement-and-non-disclosure-agreement.pdf",
+        "source_url": "https://www.gov.mb.ca/housing/pubs/procurement/for-41-supplier-confidentiality-agreement-and-non-disclosure-agreement.pdf",
+        "start": 911,
+        "end": 1857,
+        "text": "other purpose or disclosed to any third part.\n2. Manitoba Housing grants no rights to the confidential information. All confidential information shall remain the sole property of Manitoba Housing.\n3. No copies will be made or retained of any written information without the permission of Manitoba Housing.\n4. At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing.\n5. Confidential information shall not be disclosed to any employee, consultant or third party unless they have executed and agreed to be bound by the terms of the Agreement, and have been approved by Manitoba Housing.\n6. This Agreement and its validity, construction and effect shall be governed by the laws of Manitoba.\nAGREED AND ACCEPTED BY:\nDate:\nName of Representative (Please Print) Signature of Representative\nOn behalf of the Recipient (Company Name) E-mail address",
+        "retrieval_text": "other purpose or disclosed to any third part.\n2. Manitoba Housing grants no rights to the confidential information. All confidential information shall remain the sole property of Manitoba Housing.\n3. No copies will be made or retained of any written information without the permission of Manitoba Housing.\n4. At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing.\n5. Confidential information shall not be disclosed to any employee, consultant or third party unless they have executed and agreed to be bound by the terms of the Agreement, and have been approved by Manitoba Housing.\n6. This Agreement and its validity, construction and effect shall be governed by the laws of Manitoba.\nAGREED AND ACCEPTED BY:\nDate:\nName of Representative (Please Print) Signature of Representative\nOn behalf of the Recipient (Company Name) E-mail address",
+        "token_count": 172
+      },
+      "score": 0.06504494976203068
+    }
+  ],
+  "queries": [
+    "Manitoba Housing can demand that confidential information be returned.",
+    "Manitoba Housing return confidential information demand supplier confidentiality agreement",
+    "confidential information returned on demand Manitoba Housing agreement",
+    "exceptions contradictory provisions return destroy confidential information confidentiality agreement"
+  ],
+  "debate_history": [
+    {
+      "round": 1,
+      "pro": {
+        "argument": "Supported. The agreement expressly states that \"At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing\" (chunk nda033_chunk_001). That language gives Manitoba Housing a direct contractual right to demand return of the confidential information, so the claim is established by the contract as written. \n\nQualification: the demand right applies to \"all confidential information or written notes taken\" and is framed to operate \"upon demand by Manitoba Housing\" or at the conclusion of discussions, so it is tied to the agreement’s subject matter and does not extend beyond the confidential information covered by the NDA.",
+        "citations": [
+          "nda033_chunk_001",
+          "nda033_chunk_000"
+        ]
+      },
+      "con": {
+        "argument": "SUPPORTED. The contract expressly provides that “At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing” (nda033_chunk_001). That is a direct contractual demand-and-return right in favor of Manitoba Housing. The claim is therefore established as written. The scope is limited to the agreement’s covered “confidential information” and “written notes taken,” and the return obligation is triggered either at the end of discussions or upon Manitoba Housing’s demand.",
+        "citations": [
+          "nda033_chunk_001",
+          "nda033_chunk_000"
+        ]
+      },
+      "assessment": {
+        "verdict": "SUPPORTED",
+        "rationale": "The agreement expressly says that “At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing” (chunk nda033_chunk_001). This directly authorizes Manitoba Housing to demand return of the confidential information covered by the NDA. The surrounding provisions confirm the material is Manitoba Housing’s confidential information and remains its sole property (chunk nda033_chunk_000 / nda033_chunk_001).",
+        "citations": [
+          "nda033_chunk_001",
+          "nda033_chunk_000"
+        ],
+        "pro_faithfulness": 5,
+        "con_faithfulness": 5
+      }
+    },
+    {
+      "round": 2,
+      "pro": {
+        "argument": "SUPPORTED. The contract expressly gives Manitoba Housing the right to demand return of the covered materials: “At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing” (nda033_chunk_001). That language is direct and unconditional with respect to Manitoba Housing’s ability to make the demand; it is not limited to any special notice procedure or additional approval. The surrounding clauses reinforce that the information remains Manitoba Housing’s sole property and that no rights are granted in it (nda033_chunk_000, nda033_chunk_001), which is consistent with a return-on-demand obligation. Qualification: the clause applies to the agreement’s defined “confidential information” and “written notes taken,” so the demand right is confined to those materials covered by the NDA.",
+        "citations": [
+          "nda033_chunk_001",
+          "nda033_chunk_000"
+        ]
+      },
+      "con": {
+        "argument": "SUPPORTED. Clause 4 states: “At the conclusion of any discussions or upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing” (nda033_chunk_001). That is an express contractual right for Manitoba Housing to demand return of the covered materials. The scope is limited to the NDA’s “confidential information” and “written notes taken” (nda033_chunk_000, nda033_chunk_001), but within that scope the demand right is clear and unconditional; no additional notice, approval, or condition is stated.",
+        "citations": [
+          "nda033_chunk_001",
+          "nda033_chunk_000"
+        ]
+      },
+      "assessment": {
+        "verdict": "SUPPORTED",
+        "rationale": "Clause 4 expressly provides that “upon demand by Manitoba Housing, all confidential information or written notes taken shall be returned to Manitoba Housing” (nda033_chunk_001). That language gives Manitoba Housing a contractual right to demand return of the covered materials. The surrounding provisions also state that the confidential information remains Manitoba Housing’s sole property and that no rights are granted in it (nda033_chunk_000, nda033_chunk_001), which is consistent with a return-on-demand obligation. The only limitation is that the right applies to the NDA’s defined confidential information and written notes taken.",
+        "citations": [
+          "nda033_chunk_001",
+          "nda033_chunk_000"
+        ],
+        "pro_faithfulness": 5,
+        "con_faithfulness": 5
+      }
+    }
+  ],
+  "rounds_run": 2,
+  "claim": "Manitoba Housing can demand that confidential information be returned.",
+  "target_doc_id": "nda033",
+  "method": "debate",
+  "model": "openai/gpt-5.4-mini",
+  "backend": "lexical",
+  "top_k": 5,
+  "latency_seconds": 48.8052
+}

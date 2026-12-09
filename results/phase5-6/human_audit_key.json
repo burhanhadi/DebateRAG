@@ -1,0 +1,122 @@
+{
+  "test-009-A": {
+    "claim_id": "test-009",
+    "method": "rag"
+  },
+  "test-009-B": {
+    "claim_id": "test-009",
+    "method": "zero-shot"
+  },
+  "test-009-C": {
+    "claim_id": "test-009",
+    "method": "debate"
+  },
+  "test-001-A": {
+    "claim_id": "test-001",
+    "method": "zero-shot"
+  },
+  "test-001-B": {
+    "claim_id": "test-001",
+    "method": "debate"
+  },
+  "test-001-C": {
+    "claim_id": "test-001",
+    "method": "rag"
+  },
+  "test-008-A": {
+    "claim_id": "test-008",
+    "method": "zero-shot"
+  },
+  "test-008-B": {
+    "claim_id": "test-008",
+    "method": "debate"
+  },
+  "test-008-C": {
+    "claim_id": "test-008",
+    "method": "rag"
+  },
+  "test-019-A": {
+    "claim_id": "test-019",
+    "method": "zero-shot"
+  },
+  "test-019-B": {
+    "claim_id": "test-019",
+    "method": "rag"
+  },
+  "test-019-C": {
+    "claim_id": "test-019",
+    "method": "debate"
+  },
+  "test-015-A": {
+    "claim_id": "test-015",
+    "method": "zero-shot"
+  },
+  "test-015-B": {
+    "claim_id": "test-015",
+    "method": "rag"
+  },
+  "test-015-C": {
+    "claim_id": "test-015",
+    "method": "debate"
+  },
+  "test-029-A": {
+    "claim_id": "test-029",
+    "method": "zero-shot"
+  },
+  "test-029-B": {
+    "claim_id": "test-029",
+    "method": "rag"
+  },
+  "test-029-C": {
+    "claim_id": "test-029",
+    "method": "debate"
+  },
+  "test-027-A": {
+    "claim_id": "test-027",
+    "method": "zero-shot"
+  },
+  "test-027-B": {
+    "claim_id": "test-027",
+    "method": "rag"
+  },
+  "test-027-C": {
+    "claim_id": "test-027",
+    "method": "debate"
+  },
+  "test-024-A": {
+    "claim_id": "test-024",
+    "method": "zero-shot"
+  },
+  "test-024-B": {
+    "claim_id": "test-024",
+    "method": "debate"
+  },
+  "test-024-C": {
+    "claim_id": "test-024",
+    "method": "rag"
+  },
+  "test-034-A": {
+    "claim_id": "test-034",
+    "method": "rag"
+  },
+  "test-034-B": {
+    "claim_id": "test-034",
+    "method": "debate"
+  },
+  "test-034-C": {
+    "claim_id": "test-034",
+    "method": "zero-shot"
+  },
+  "test-035-A": {
+    "claim_id": "test-035",
+    "method": "debate"
+  },
+  "test-035-B": {
+    "claim_id": "test-035",
+    "method": "zero-shot"
+  },
+  "test-035-C": {
+    "claim_id": "test-035",
+    "method": "rag"
+  }
+}

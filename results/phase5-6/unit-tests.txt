@@ -1,0 +1,28 @@
+test_audit_blinding_and_fields (test_experiments.ExperimentTests.test_audit_blinding_and_fields) ... ok
+test_evidence_matched_preserves_passage_order (test_experiments.ExperimentTests.test_evidence_matched_preserves_passage_order) ... ok
+test_execution_failure_in_denominator_and_paired_delta (test_experiments.ExperimentTests.test_execution_failure_in_denominator_and_paired_delta) ... ok
+test_human_packet_is_stratified_and_preserves_review (test_experiments.ExperimentTests.test_human_packet_is_stratified_and_preserves_review) ... ok
+test_joined_offset_coverage_and_scope (test_experiments.ExperimentTests.test_joined_offset_coverage_and_scope) ... ok
+test_resume_preserves_complete_attempts (test_experiments.ExperimentTests.test_resume_preserves_complete_attempts) ... ok
+test_citation_validation (test_phase2.Phase2Tests.test_citation_validation) ... ok
+test_multi_query_rebuild_and_unknown_target (test_phase2.Phase2Tests.test_multi_query_rebuild_and_unknown_target) ... ok
+test_openrouter_accepts_fixed_paid_models (test_phase2.Phase2Tests.test_openrouter_accepts_fixed_paid_models) ... ok
+test_openrouter_reports_embedded_provider_error_without_message (test_phase2.Phase2Tests.test_openrouter_reports_embedded_provider_error_without_message) ... ok
+test_openrouter_retries_short_rate_limit_once (test_phase2.Phase2Tests.test_openrouter_retries_short_rate_limit_once) ... ok
+test_openrouter_schema_with_mocked_http (test_phase2.Phase2Tests.test_openrouter_schema_with_mocked_http) ... ok
+test_openrouter_stops_before_network_without_key (test_phase2.Phase2Tests.test_openrouter_stops_before_network_without_key) ... ok
+test_restore_offsets_and_cover_all_contracts (test_phase2.Phase2Tests.test_restore_offsets_and_cover_all_contracts) ... ok
+test_scoped_search_for_every_contract (test_phase2.Phase2Tests.test_scoped_search_for_every_contract) ... ok
+test_semantic_backend_sends_document_filter (test_phase2.Phase2Tests.test_semantic_backend_sends_document_filter) ... ok
+test_agent_rounds_and_judge_grounding (test_verification.VerificationTests.test_agent_rounds_and_judge_grounding) ... ok
+test_compiled_langgraph (test_verification.VerificationTests.test_compiled_langgraph) ... ok
+test_frozen_benchmark (test_verification.VerificationTests.test_frozen_benchmark) ... ok
+test_malformed_verdict_is_rejected (test_verification.VerificationTests.test_malformed_verdict_is_rejected) ... ok
+test_missing_retrieval_finishes_without_debate (test_verification.VerificationTests.test_missing_retrieval_finishes_without_debate) ... ok
+test_rag_uses_only_scoped_evidence (test_verification.VerificationTests.test_rag_uses_only_scoped_evidence) ... ok
+test_zero_shot_input_has_no_evidence (test_verification.VerificationTests.test_zero_shot_input_has_no_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.519s
+
+OK
